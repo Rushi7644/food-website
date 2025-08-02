@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Order Now - Brofessionals Kitchen</title>
+  <link rel="icon" href="https://media.istockphoto.com/id/1206806317/vector/shopping-cart-icon-isolated-on-white-background.jpg?s=612x612&w=0&k=20&c=1RRQJs5NDhcB67necQn1WCpJX2YMfWZ4rYi1DFKlkNA=" type="image/png">
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fff8f2;
+    }
+
+    .order-form {
+      max-width: 400px;
+      margin: 40px auto;
+      background-color: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .order-form h2 {
+      text-align: center;
+    }
+
+    .order-form label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    .order-form input,
+    .order-form textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    .order-form button {
+      margin-top: 20px;
+      width: 100%;
+      padding: 10px;
+      background-color: #ffa07a;
+      border: none;
+      color: white;
+      font-size: 1rem;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .order-form button:hover {
+      background-color: #ff6b6b;
+    }
+
+    nav {
+      background-color: #ffa07a;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+
+    header {
+      background-color: #ff6b6b;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .back-button {
+      display: block;
+      margin: 10px auto;
+      text-align: center;
+      text-decoration: none;
+      color: #ff6b6b;
+      font-weight: bold;
+    }
+  </style>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Order Your Food</h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <a href="menu.html" class="back-button">Back to Menu</a>
+
+  <form class="order-form" id="orderForm">
+    <h2>Order: <span id="itemName">Loading...</span></h2>
+
+    <label for="name">Your Name</label>
+    <input type="text" id="name" required />
+
+    <label for="address">Delivery Address</label>
+    <textarea id="address" rows="3" required></textarea>
+
+    <label for="quantity">Quantity</label>
+    <input type="number" id="quantity" min="1" value="1" required />
+
+    <button type="submit">Place Order</button>
+  </form>
+
+  <script>
+    const urlParams = new URLSearchParams(window.location.search);
+    const item = urlParams.get("item");
+
+    if (item) {
+      document.getElementById("itemName").textContent = item;
+    } else {
+      document.getElementById("itemName").textContent = "Unknown Item";
+    }
+
+    document.getElementById("orderForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      const name = document.getElementById("name").value;
+      const address = document.getElementById("address").value;
+      const quantity = document.getElementById("quantity").value;
+
+      alert(`✅ Thank you, ${name}!\nYou ordered ${quantity} x ${item}.\nIt will be delivered to: ${address}`);
+      window.location.href = "menu.html";
+    });
+  </script>
+
+</body>
+</html>
