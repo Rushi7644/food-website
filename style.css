@@ -1,0 +1,171 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0; 
+    background-color: #fff8f2;
+    color: #333;
+    background-image: url(food.jpg);
+  }
+  
+  header {
+    background-color: #ff6b6b;
+    color: white;
+    padding: 20px;
+    text-align: center;
+
+  }
+  header img{
+    height: 50px;
+    margin-right: 20px;
+  }
+  
+  nav {
+    background-color: #ffa07a;
+    padding: 10px 0;
+    text-align: center;
+  }
+  
+  nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+  }
+  
+  .hero {
+    background-image: url(food.jpg);
+    height: 600px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 2rem;
+    text-shadow: 2px 2px 6px #000;
+  }
+  
+  .content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    padding: 30px 40px;
+  }
+  
+  .card {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+  }
+  
+  .card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+  
+  .card-body {
+    padding: 15px;
+  }
+  /*
+  .order-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: #ffa07a;
+    color: white;
+    font-size: 1.2rem;
+    border-radius: 6px;
+    text-decoration: none;
+    overflow: hidden;
+    transition: width 0.3s ease;
+    white-space: nowrap;
+  }
+
+  .order-btn .text {
+    margin-left: 8px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    font-size: 1rem;
+  }
+
+  .order-btn:hover {
+    width: 140px;
+  }
+
+  .order-btn:hover .text {
+    opacity: 1;
+  }*/
+  .order-btn {
+    display: inline-flex;
+    align-items: center;
+    background-color: #ffa07a;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    overflow: hidden;
+    width: 50px;
+    height: 40px;
+    padding: 0 10px;
+    transition: width 0.3s ease;
+    white-space: nowrap;
+  }
+
+  .order-btn .icon {
+    flex-shrink: 0;
+    font-size: 1.2rem;
+    transition: transform 0.3s ease;
+  }
+
+  .order-btn .text {
+    margin-left: 8px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    font-size: 1rem;
+  }
+
+  .order-btn:hover {
+    width: 140px;
+  }
+
+  .order-btn:hover .text {
+    opacity: 1;
+  }
+  .header-container {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+  }
+  
+  .logo {
+    height: 90px;
+    width: 90px;
+    border-radius: 8px;
+  }
+  .auth-links{
+    position: absolute;
+    top: 70px;
+    right: 70px;
+    display: flex;
+    gap: 10px;
+    font-size: 25px;
+  }
+  .auth-links :hover{
+    opacity: 0.5;
+  }
+  .back-button{
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 15px;
+    background-color: #e67e22;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+  }
+  .back-button :hover{
+    background-color: #d35400;
+    opacity: 0.5;
+  }
